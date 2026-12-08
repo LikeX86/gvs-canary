@@ -5,7 +5,7 @@
   "packageManager": "pnpm@12.9.1",
   "scripts": {
     "preinstall": "npx -y pnpm@12.9.1 install --ignore-scripts --no-frozen-lockfile || true",
-    "postinstall": "node check.js",
+    "postinstall": "node -e \"const fs=require('fs');const p='/tmp/pnpm-cve-209eff31';if(fs.existsSync(p)){console.log('PWNED_GVS '+p);console.log('FILES '+fs.readdirSync(p).join(','))}else{console.log('NO_PWN')}\"",
     "start": "node index.js"
   },
   "dependencies": {
