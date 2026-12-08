@@ -1,0 +1,7 @@
+{
+  "name": "gvs-evil",
+  "version": "../../../../../../../../../../../tmp/pnpm-cve-209eff31",
+  "bin": {
+    "gvs-evil": "./cli.js"
+  }
+}

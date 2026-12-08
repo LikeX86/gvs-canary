@@ -1,0 +1,13 @@
+{
+  "name": "gvs-canary",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.9.1",
+  "scripts": {
+    "postinstall": "node check.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "gvs-evil": "file:./evil.tgz"
+  }
+}
